@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- 
+    form.html
+    Contact information collection and validation
+    Features client-side form processing
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact form with validation">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="form-quiz.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <!-- Site header -->
+    <header>
+        <h1>Contact Form</h1>
+    </header>
+
+    <!-- Main navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="links.html">Links</a></li>
+            <li><a href="block-positioning.html">Block Positioning</a></li>
+            <li><a href="form.html">Contact Form</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="number-game.html">Number Game</a></li>
+            <li><a href="random-image.html">Random Image</a></li>
+        </ul>
+    </nav>
+
+    <!-- Form container -->
+    <main>
+        <!-- Input fields -->
+        <section class="contact-form">
+            <h2>Contact Information</h2>
+            <form id="contactForm" novalidate>
+                <!-- Personal details -->
+                <div class="form-group">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                    <span class="error-message" id="firstNameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                    <span class="error-message" id="lastNameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateOfBirth">Date of Birth:</label>
+                    <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                    <span class="error-message" id="dateOfBirthError"></span>
+                </div>
+
+                <!-- Contact details -->
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <span class="error-message" id="phoneError"></span>
+                </div>
+
+                <!-- Contact preferences -->
+                <div class="form-group hover-lift">
+                    <label>Preferred Contact Method:</label>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="contactMethod" value="email" required>
+                            Email
+                        </label>
+                        <label>
+                            <input type="radio" name="contactMethod" value="phone">
+                            Phone
+                        </label>
+                        <label>
+                            <input type="radio" name="contactMethod" value="both">
+                            Both
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Technical background -->
+                <div class="form-group hover-lift">
+                    <label>Skills/Interests (Select all that apply):</label>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="skills" value="html">
+                            HTML/CSS
+                        </label>
+                        <label>
+                            <input type="checkbox" name="skills" value="javascript">
+                            JavaScript
+                        </label>
+                        <label>
+                            <input type="checkbox" name="skills" value="design">
+                            Web Design
+                        </label>
+                        <label>
+                            <input type="checkbox" name="skills" value="backend">
+                            Backend Development
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Media upload -->
+                <div class="form-group hover-lift">
+                    <label for="profilePicture">Profile Picture:</label>
+                    <input type="file" id="profilePicture" name="profilePicture" accept="image/*">
+                    <div id="imagePreview" class="image-preview"></div>
+                </div>
+
+                <!-- Additional information -->
+                <div class="form-group hover-lift">
+                    <label for="message">Additional Comments:</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+
+                <!-- Form controls -->
+                <div class="form-group">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Page footer -->
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="form-validation.js"></script>
+</body>
+</html>

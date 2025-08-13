@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Number guessing game implementation">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <header>
+        <h1>Number Guessing Game</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="links.html">Links</a></li>
+            <li><a href="block-positioning.html">Block Positioning</a></li>
+            <li><a href="form.html">Contact Form</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="number-game.html" aria-current="page">Number Game</a></li>
+            <li><a href="random-image.html">Random Image</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Game Mode Selection -->
+        <section id="game-selection" class="game-section">
+            <h2>Choose Game Mode</h2>
+            <p>Welcome to the Number Guessing Game!</p>
+            <div class="button-container">
+                <button id="start-game1" class="hover-lift">I'll Guess Computer's Number</button>
+                <button id="start-game2" class="hover-lift">Computer Guesses My Number</button>
+            </div>
+        </section>
+
+        <!-- Player Guessing Mode -->
+        <section id="game1" class="game-section" style="display: none;">
+            <h2>Guess the Number</h2>
+            <p>I'm thinking of a number between 1 and 100. Can you guess it?</p>
+            <div class="game-container">
+                <div class="input-group">
+                    <input type="number" id="player-input" placeholder="Enter your guess" min="1" max="100">
+                    <button id="try-button" class="hover-lift">Try</button>
+                </div>
+                <div id="message1" class="message"></div>
+                <button id="restart-button1" class="hover-lift" style="display: none;">Play Again</button>
+            </div>
+        </section>
+
+        <!-- Computer Guessing Mode -->
+        <section id="game2" class="game-section" style="display: none;">
+            <h2>Think of a Number</h2>
+            <p>Think of a number between 1 and 100, and I'll try to guess it!</p>
+            <div class="game-container">
+                <div id="message2" class="message"></div>
+                <div class="button-group">
+                    <button id="lower-button" class="hover-lift">Too High</button>
+                    <button id="greater-button" class="hover-lift">Too Low</button>
+                    <button id="found-button" class="hover-lift">Correct!</button>
+                </div>
+                <button id="restart-button2" class="hover-lift" style="display: none;">Play Again</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="number-game.js"></script>
+</body>
+</html>

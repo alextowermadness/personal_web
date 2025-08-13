@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- 
+    block-positioning.html
+    Layout demonstration page showcasing responsive block arrangements
+    Core component of web development coursework
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Block positioning exercise solution with interactive features">
+    <title>Block Positioning Exercise</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blocks.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <!-- Site header -->
+    <header>
+        <h1>Block Positioning Exercise</h1>
+    </header>
+
+    <!-- Primary navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="links.html">Links</a></li>
+            <li><a href="block-positioning.html">Block Positioning</a></li>
+            <li><a href="form.html">Contact Form</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="number-game.html">Number Game</a></li>
+            <li><a href="random-image.html">Random Image</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page content -->
+    <main>
+        <!-- Layout control panel -->
+        <section class="controls-section">
+            <h2>Layout Controls</h2>
+            <div class="control-panel">
+                <!-- Preset layouts -->
+                <div class="template-controls">
+                    <h3>Layout Templates</h3>
+                    <button onclick="loadTemplate('default')" class="hover-lift">Default Layout</button>
+                    <button onclick="loadTemplate('wide')" class="hover-lift">Wide Columns</button>
+                    <button onclick="loadTemplate('narrow')" class="hover-lift">Narrow Header</button>
+                </div>
+
+                <!-- Color selection tools -->
+                <div class="color-controls">
+                    <h3>Block Colors</h3>
+                    <div class="color-picker">
+                        <label for="headerColor">Header Color:</label>
+                        <input type="color" id="headerColor" value="#00bcd4">
+                    </div>
+                    <div class="color-picker">
+                        <label for="leftColor">Left Column Color:</label>
+                        <input type="color" id="leftColor" value="#f44336">
+                    </div>
+                    <div class="color-picker">
+                        <label for="rightColor">Right Column Color:</label>
+                        <input type="color" id="rightColor" value="#4caf50">
+                    </div>
+                    <div class="color-picker">
+                        <label for="footerColor">Footer Color:</label>
+                        <input type="color" id="footerColor" value="#ffc107">
+                    </div>
+                </div>
+
+                <!-- Layout persistence -->
+                <div class="save-controls">
+                    <h3>Save/Load Layout</h3>
+                    <button onclick="saveLayout()" class="hover-lift">Save Current Layout</button>
+                    <button onclick="loadSavedLayout()" class="hover-lift">Load Saved Layout</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive block demonstration -->
+        <section class="block-demo">
+    <h2>Block Layout Demo</h2>
+    <div class="blocks-container">
+                <div class="block header-block" id="headerBlock">
+                    <p>Header</p>
+                    <div class="resize-handle"></div>
+                </div>
+                
+                <div class="columns-container">
+                    <div class="block left-column" id="leftBlock">
+                        <p>Left Column</p>
+                        <div class="resize-handle"></div>
+                    </div>
+                    
+                    <div class="block right-column" id="rightBlock">
+                        <p>Right Column</p>
+                        <div class="resize-handle"></div>
+                    </div>
+                </div>
+                
+                <div class="block footer-block" id="footerBlock">
+                    <p>Footer</p>
+                    <div class="resize-handle"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Site footer -->
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="blocks.js"></script>
+</body>
+</html>

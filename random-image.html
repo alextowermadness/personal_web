@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Random image display exercise">
+    <title>Random Image Display</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body onload="showRandomImage()">
+    <header>
+        <h1>Random Image Display</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="links.html">Links</a></li>
+            <li><a href="block-positioning.html">Block Positioning</a></li>
+            <li><a href="form.html">Contact Form</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="number-game.html">Number Game</a></li>
+            <li><a href="random-image.html" aria-current="page">Random Image</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="image-section">
+            <h2>Random Image Generator</h2>
+            <div class="container">
+                <div class="image-wrapper">
+                    <img id="pic" src="image1.jpg" alt="Random image" style="width: 200px">
+                </div>
+                <div class="button-container">
+                    <button onclick="showRandomImage()" class="hover-lift">Show Random Image</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+    <script src="menu.js"></script>
+    <script src="random-image.js"></script>
+</body>
+</html>

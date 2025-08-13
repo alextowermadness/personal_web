@@ -1,0 +1,142 @@
+/* 
+   animations.css
+   Handles all animation and transition effects across the site
+   Last updated: February 2025
+*/
+
+/* Smooth transitions between pages */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+.slide-in {
+    animation: slideIn 0.5s ease-out;
+}
+
+
+
+ .exercise {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .code-container {
+            position: relative;
+            margin: 1rem 0;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .exercise-demo {
+            margin-top: 1rem;
+            padding: 1rem;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+        }
+
+        .input-section {
+            margin-bottom: 1rem;
+        }
+
+        .result {
+            min-height: 50px;
+            padding: 1rem;
+            background-color: #e9ecef;
+            border-radius: 4px;
+            margin-top: 1rem;
+        }
+
+        /* Difficulty selector interface */
+        .difficulty-selector {
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .difficulty-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+
+
+
+
+
+/* Content reveal on scroll */
+.scroll-fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.scroll-fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Loading state indicator */
+.loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+/* Interactive element animations */
+.hover-lift {
+    transition: transform 0.3s ease;
+}
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+/* Core animation definitions */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideIn {
+    from { 
+        transform: translateX(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Global scroll settings */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation link interactions */
+nav a {
+    position: relative;
+    overflow: hidden;
+}
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #3498db;
+    transition: width 0.3s ease;
+}
+nav a:hover::after {
+    width: 100%;
+}

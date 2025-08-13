@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive quiz with various question types">
+    <title>Interactive Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="form-quiz.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <header>
+        <h1>Web Development Quiz</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="links.html">Links</a></li>
+            <li><a href="block-positioning.html">Block Positioning</a></li>
+            <li><a href="form.html">Contact Form</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="number-game.html">Number Game</a></li>
+            <li><a href="random-image.html">Random Image</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="quiz-container">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar" id="quizProgress"></div>
+                </div>
+                <div class="quiz-info">
+                    <div class="timer" id="quizTimer">Time: 00:00</div>
+                    <div class="category">Category: Web Development</div>
+                </div>
+            </div>
+
+            <div class="time-warning">
+                <p>⚠️ You have 3 minutes to complete this quiz. The quiz will be automatically submitted when time runs out.</p>
+            </div>
+
+            <h2>Test Your Web Development Knowledge</h2>
+            <form id="quizForm">
+                <!-- Original Questions -->
+                <div class="question">
+                    <h3>1. What does HTML stand for?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="htmlQuestion" value="1">
+                            Hyper Text Markup Language
+                        </label>
+                        <label>
+                            <input type="radio" name="htmlQuestion" value="2">
+                            High Tech Modern Language
+                        </label>
+                        <label>
+                            <input type="radio" name="htmlQuestion" value="3">
+                            Hyperlinks and Text Markup Language
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>2. Which of these are valid CSS selectors? (Select all that apply)</h3>
+                    <div class="options">
+                        <label>
+                            <input type="checkbox" name="cssSelectors" value="1">
+                            .class
+                        </label>
+                        <label>
+                            <input type="checkbox" name="cssSelectors" value="2">
+                            #id
+                        </label>
+                        <label>
+                            <input type="checkbox" name="cssSelectors" value="3">
+                            element
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>3. Which of these is not a JavaScript data type?</h3>
+                    <select name="jsDataType" id="jsDataType">
+                        <option value="">-- Select an answer --</option>
+                        <option value="1">String</option>
+                        <option value="2">Boolean</option>
+                        <option value="3">Integer</option>
+                        <option value="4">Object</option>
+                    </select>
+                </div>
+
+                <!-- New Questions -->
+                <div class="question">
+                    <h3>4. What is the main purpose of HTML?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="htmlPurpose" value="1">
+                            To style web pages
+                        </label>
+                        <label>
+                            <input type="radio" name="htmlPurpose" value="2">
+                            To create the structure of a web page
+                        </label>
+                        <label>
+                            <input type="radio" name="htmlPurpose" value="3">
+                            To make web pages interactive
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>5. Which tag is used to create a hyperlink in HTML?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="linkTag" value="1">
+                            &lt;a&gt;
+                        </label>
+                        <label>
+                            <input type="radio" name="linkTag" value="2">
+                            &lt;link&gt;
+                        </label>
+                        <label>
+                            <input type="radio" name="linkTag" value="3">
+                            &lt;href&gt;
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>6. Which of the following is the correct structure of an HTML document?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="htmlStructure" value="1">
+                            &lt;header&gt; &lt;body&gt; &lt;footer&gt;
+                        </label>
+                        <label>
+                            <input type="radio" name="htmlStructure" value="2">
+                            &lt;html&gt; &lt;head&gt; &lt;body&gt;
+                        </label>
+                        <label>
+                            <input type="radio" name="htmlStructure" value="3">
+                            &lt;title&gt; &lt;html&gt; &lt;body&gt;
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>7. What is the purpose of CSS?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="cssPurpose" value="1">
+                            To define the layout and styling of a webpage
+                        </label>
+                        <label>
+                            <input type="radio" name="cssPurpose" value="2">
+                            To add interactivity to a webpage
+                        </label>
+                        <label>
+                            <input type="radio" name="cssPurpose" value="3">
+                            To store data in a webpage
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>8. Which CSS property is used to change the text color?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="colorProperty" value="1">
+                            background-color
+                        </label>
+                        <label>
+                            <input type="radio" name="colorProperty" value="2">
+                            text-color
+                        </label>
+                        <label>
+                            <input type="radio" name="colorProperty" value="3">
+                            color
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>9. What does the # symbol represent in CSS?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="cssSymbol" value="1">
+                            A class selector
+                        </label>
+                        <label>
+                            <input type="radio" name="cssSymbol" value="2">
+                            An ID selector
+                        </label>
+                        <label>
+                            <input type="radio" name="cssSymbol" value="3">
+                            A tag selector
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>10. What is JavaScript mainly used for?</h3>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="jsPurpose" value="1">
+                            Styling web pages
+                        </label>
+                        <label>
+                            <input type="radio" name="jsPurpose" value="2">
+                            Adding interactivity to web pages
+                        </label>
+                        <label>
+                            <input type="radio" name="jsPurpose" value="3">
+                            Storing data on the server
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" id="submitQuiz">Submit Quiz</button>
+            </form>
+
+            <div id="quizResults" class="hidden">
+                <h3>Your Results</h3>
+                <p>Score: <span id="score">0</span></p>
+                <button type="button" id="retakeQuiz">Retake Quiz</button>
+            </div>
+
+            <div class="additional-options">
+                <button type="button" id="shareResults" class="hover-lift">Share Results</button>
+                <div class="score-history" id="scoreHistory">
+                    <h3>Previous Scores</h3>
+                    <ul></ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>
